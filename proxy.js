@@ -1,7 +1,7 @@
 import { createServerSupabaseClient } from '@/lib/supabaseServer'
 import { NextResponse } from 'next/server'
 
-export async function middleware(request) {
+export async function proxy(request) {
   const { pathname } = request.nextUrl
 
   // Routes that don't require authentication
